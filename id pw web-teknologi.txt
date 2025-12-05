@@ -1,0 +1,2 @@
+email : admin123@example.com
+password : admin123
